@@ -20,6 +20,13 @@ I am now including an image as an example:
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 
+FLUKE 87 V TRUE RMS MULTIMETER
+MY 69 AUTO RANGE DMM
+
+GLOBAL SPECIALTIES MODEL 1301A POWER SUPPLY
+TEKTRONIX TDS 2012 TWO CHANNEL DIGITAL STORAGE OSCILLOSCOPE
+GLOBAL SPECIALTIES IN 200KHZ FUNCTION GENERATOR 2001A 
+
 # Test Procedures
 How did you test the system to get your results
 
