@@ -33,5 +33,8 @@ How did you test the system to get your results
 # Test Results
 What are your results?
 
+#Lab Questions
+1. 
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
