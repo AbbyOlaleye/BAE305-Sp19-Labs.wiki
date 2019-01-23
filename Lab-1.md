@@ -1,6 +1,6 @@
 # Lab 1 - Well-Equipped
 
-# By: Joe Dvorak
+# By: Abby Olaleye
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
