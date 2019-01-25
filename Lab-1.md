@@ -3,38 +3,45 @@
 # By: Abby Olaleye
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+This lab acts as an introduction to future labs because the knowledge during this lab is required to successfully get through the other labs. The goal is to learn to use several important pieces of electronic test equipment. The equipment used for this lab include a Digital Multi meter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.) and a Direct Current Power Supply (DCPS). They generate and measure electronic signals. The results show that for measuring resistance the Fluke DMM was a more reliable equipment than the Generic DMM. However, for measuring capacitance the Dedicated Capacitance Meter (DCM) was more reliable than the Fluke DMM. In addition, completing the introductory GitHub tutorial "Hello World" and posting lab report to learn how to use GitHub for future collaboration was a lab objective.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* 4 Resistors
+* 4 Capacitors
+* Cables
+* Proto board 
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
+1. Firstly, summarize the color coded, expected resistance, maximum and minimum values to be within the tolerance, and measured resistance.
+2. Measure the resistance of the four resistors. The actual resistance is determined by using both DMMs (Fluke and Generic). Adjust setting to Kilo or Mega Ohms when compared to the expected resistance.
+3. Measure the capacitance of the four capacitors. The actual capacitance is determined by using by using the Fluke DMM and the dedicated capacitance meter. May need to adjust to micro Farads.
+4. Plug D.C. Power Supply in, and set the output of V1 and V2 to +1.5V, +7.0V, and +12.0V. Measure each with the DMM using the provided cables. Also measure the value of the +5.0V output. Ensure that the leads are set to measure voltage and set the front dial to read D.C. voltage.  
+5. Connect the Function Generator (FG) to the proto board and set it to produce a 2kHz sine wave of maximum amplitude. Observe the produced wave with the oscilloscope. Afterwards, measure the amplitude and frequency of the wave 5 different ways:
+a. “Counting squares” on the oscilloscope screen
+b. Using the moveable cursors on the oscilloscope
+c. Using the measurement features of the oscilloscope
+d. Using the Generic DMM
+e. Using the Fluke DMM
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
-
-FLUKE 87 V TRUE RMS MULTIMETER
-MY 69 AUTO RANGE DMM
-
-GLOBAL SPECIALTIES MODEL 1301A POWER SUPPLY
-TEKTRONIX TDS 2012 TWO CHANNEL DIGITAL STORAGE OSCILLOSCOPE
-GLOBAL SPECIALTIES IN 200KHZ FUNCTION GENERATOR 2001A 
-
-# Test Procedures
-How did you test the system to get your results
+* FLUKE 115 V TRUE RMS MULTIMETER
+* MY 69 AUTO RANGE DMM -
+* BK PRECISION 815
+* GLOBAL SPECIALTIES MODEL 1301A POWER SUPPLY
+* TEKTRONIX TDS 2012 TWO CHANNEL DIGITAL STORAGE OSCILLOSCOPE
+* GLOBAL SPECIALTIES IN 200KHZ FUNCTION GENERATOR 2001A 
 
 # Test Results
-What are your results?
+![](https://github.com/AbbyOlaleye/BAE305-Sp19-Labs/blob/master/dfg.JPG)
 
 #Lab Questions
-1. 
+1. Do the instruments agree with each other and with the expected value?
+Both the Fluke and Generic DMMs are within the calculated expected tolerance range for resistance. They are both significantly close to each other. The Fluke DMM and the DCM closely agree with each other. However, the Fluke DMM was unable to measure the smallest capacitance of 0.01 micro-Farads which the DCM could measure. 
+
+2. Do the instruments agree with each other?
+The DCPS and the Fluke DMM do agree with each other. However, the Fluke provides a more accurate reading because accurately reading the DCPS is hard. 
+
+3. Do the instruments agree?
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
