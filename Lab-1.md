@@ -25,7 +25,7 @@ e. Using the Fluke DMM
 
 # Test Equipment
 * FLUKE 115 V TRUE RMS MULTIMETER
-* MY 69 AUTO RANGE DMM -
+* MY 69 AUTO RANGE DMM
 * BK PRECISION 815
 * GLOBAL SPECIALTIES MODEL 1301A POWER SUPPLY
 * TEKTRONIX TDS 2012 TWO CHANNEL DIGITAL STORAGE OSCILLOSCOPE
@@ -45,4 +45,4 @@ The DCPS and the Fluke DMM do agree with each other. However, the Fluke provides
 The Generic DMM and the Fluke DMM do not agree with each other. When compared to the other ways of measuring the amplitude which are: "counting squares", using the moveable cursors and measurement features of oscilloscope, the instruments are not accurate, particularly the Generic DMM.
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+The measured readings from the different electronic instruments most frequently aligned with their expected values. There were only slights variations between the Fluke DMM and Generic DMM, and values were within the expected range. Similarly, there were only slight variations when measuring the capacitance with the Fluke DMM and the DCM. The measured voltage readings from the DMM were close to voltage the D.C. Power Supply. The variations is most probably a result of human error, being unable to accurately turn the knob to the required value. The only significant difference during the lab was from the Generic DMM measuring the amplitude of the wave. However, the reason for this is unknown.
