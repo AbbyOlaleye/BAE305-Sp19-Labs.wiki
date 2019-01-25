@@ -34,7 +34,7 @@ e. Using the Fluke DMM
 # Test Results
 ![](https://github.com/AbbyOlaleye/BAE305-Sp19-Labs/blob/master/dfg.JPG)
 
-#Lab Questions
+# Lab Questions
 1. Do the instruments agree with each other and with the expected value?
 Both the Fluke and Generic DMMs are within the calculated expected tolerance range for resistance. They are both significantly close to each other. The Fluke DMM and the DCM closely agree with each other. However, the Fluke DMM was unable to measure the smallest capacitance of 0.01 micro-Farads which the DCM could measure. 
 
@@ -42,6 +42,7 @@ Both the Fluke and Generic DMMs are within the calculated expected tolerance ran
 The DCPS and the Fluke DMM do agree with each other. However, the Fluke provides a more accurate reading because accurately reading the DCPS is hard. 
 
 3. Do the instruments agree?
+The Generic DMM and the Fluke DMM do not agree with each other. When compared to the other ways of measuring the amplitude which are: "counting squares", using the moveable cursors and measurement features of oscilloscope, the instruments are not accurate, particularly the Generic DMM.
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
