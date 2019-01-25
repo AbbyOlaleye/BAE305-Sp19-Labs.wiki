@@ -1,4 +1,4 @@
-# Lab 1 - Well-Equipped
+# Lab 1 - Introduction,DC Components and Lab Equipment
 
 # By: Abby Olaleye
 
