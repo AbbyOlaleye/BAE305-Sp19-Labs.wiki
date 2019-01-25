@@ -1,1 +1,1 @@
-Welcome to the BAE305-Sp-19-Lab1 wiki!
+Welcome to the BAE305 Spring '19 Labs wiki!
