@@ -111,7 +111,7 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 Branches in parallel have the same voltage running through them, while branches in series do not have the same voltage. Thus, the branch of R2 and R3 should have the same voltage as R4. The branch of R7 and R8 should have the same voltage as R6. The voltage across these are not the same because of the resistor R5 in series with the parallel voltages. 
 
 ### Q3: Why is there a difference in the voltage in some branches?
-The voltage across the branches are not the same because of the resistor R5 in series with the parallel voltages
+The voltage across the branches are not the same because of the resistor R5 in series with the parallel voltages.
 
 ### Q4:  What is the sensor resistance (R1) when the sensor reads 3.63V? 
 12.38E3Ω
