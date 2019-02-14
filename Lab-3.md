@@ -90,9 +90,9 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 
 ## Part 3 - Potentiometer
 
-| Resistance |     Reading      | 
+| Resistance |     Reading (kΩ) | 
 | ---------- | ---------------- |
-|     R?     |                  |
+|     R?     |      35.7        |
 |     R1     |                  |
 |     R2     |                  |
 |     R3     |                  |
