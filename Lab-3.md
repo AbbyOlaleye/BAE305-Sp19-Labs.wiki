@@ -8,6 +8,8 @@
 ![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwe.JPG)
 
 # Results
+## Part 1 - Series Circuit
+
 | Current | Simulated Currents |
 | ------- | ------------------ |
 |         |                    |
@@ -18,5 +20,16 @@
 |   VR2   |
 |   VR3   |
 |   VR4   |
+
+| Current | Simulated Currents |
+| --------| ------------------ |
+|    I1   | 
+|    I2   |
+|    I3   |
+|    I4   |
+|    I5   |
+|    I6   |
+|    I7   |
+
 
 # Discussion
