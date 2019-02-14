@@ -30,7 +30,10 @@ Get familiar with the inner-workings of PartSim, an online circuit simulator. Id
 
 # Assembly Procedures
 ## Part 1
-
+* Build circuit below with simulation software (PartSim) and a proto board
+* Measure the voltage drop across each resistor using resistor using voltage probes on the proto board and simulation
+* Measure the current using the current probe in the simulation 
+![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwer.JPG)
 
 ## Part 2.1
 
