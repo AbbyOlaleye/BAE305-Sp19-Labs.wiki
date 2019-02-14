@@ -73,6 +73,11 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 |   I4    |        -1.08E-3        |
 |   I5    |        9.789E-6        |
 |   I6    |        1.07E-3         |
+### Q1. In your lab report show currents entering and leaving a node using equations:
+* I2 = I1 - I3
+* I4 = I1 + I5
+* I5 = I6 + I7
+* I6 = I5 - I7
 
 ## Part 2.2 - KVL
 
@@ -99,18 +104,14 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 |    Imax    |                  |
 
 # Lab Questions Answered
-1. In your lab report show currents entering and leaving a node using equations:
-* I2 = I1 - I3
-* I4 = I1 + I5
-* I5 = I6 + I7
-* I6 = I5 - I7
+
 
 
 2. Which branches have the same voltage? Which do not?	
 					
 3. Why is there a difference in the voltage in some branches?
 4. What is the sensor resistance (R1) when the sensor reads 3.63V?
-5. What is the sensor 
+5. What is the sensor resistance (R2) when the sensor reads 3.63V?
 
 
 # Discussion
