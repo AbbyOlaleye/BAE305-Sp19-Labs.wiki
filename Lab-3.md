@@ -41,41 +41,37 @@ Get familiar with the inner-workings of PartSim, an online circuit simulator. Id
 # Results
 ## Part 1 - Series Circuit
 
-| Current | Simulated Currents |
-| ------- | ------------------ |
-|         |                    |
-
-| Voltage | Measured Voltages | Simulated Voltage| 
-| --------| ----------------- | ---------------- |
-|   VR1   | 
-|   VR2   |
-|   VR3   |
-|   VR4   |
+| Current | Simulated Currents (A) | 
+| ------- | ---------------------- |
+|   I1    |        1.2E-3          |
+| Voltage |  Measured Voltage (V)  | Simulated Voltage (V) |
+|   VR1   |        1.189           |        1.2            |
+|   VR2   |        2.626           |        2.66           |
+|   VR3   |        6.072           |        6.14
 
 ## Part 2.1 - KCL
 
-| Current | Simulated Currents |
-| --------| ------------------ |
-|    I1   | 
-|    I2   |
-|    I3   |
-|    I4   |
-|    I5   |
-|    I6   |
-|    I7   |
+| Current |   Simulated Currents   |
+| --------| ---------------------- |
+|   I1    |        2.77E-3         |
+|   I2    |        993.7E-6        |
+|   I3    |        697E-6          |
+|   I4    |        -1.08E-3        |
+|   I5    |        9.789E-6        |
+|   I6    |        1.07E-3         |
 
 ## Part 2.2 - KVL
 
-|           | Measured Voltage | Simulated Voltage |
-| --------- | ---------------- | ----------------- |
-|    VR1    |                  |                   |
-|    VR2    |                  |                   |
-|    VR3    |                  |                   |
-|    VR4    |                  |                   |
-|    VR5    |                  |                   |
-|    VR6    |                  |                   |
-|    VR7    |                  |                   |
-|    VR8    |                  |                   |
+| Voltage | Measured Voltages | Simulated Voltage| 
+| --------| ----------------- | ---------------- |
+|   VR1   |      12.27V       |     13.019V      |
+|   VR2   |      0.297V       |     0.218V       |
+|   VR3   |      6.413V       |     6.26V        |
+|   VR4   |      6.62V        |     6.98V        |
+|   VR5   |      2.245V       |     2.38V        |
+|   VR6   |      4.368V       |     4.6V         |
+|   VR7   |      3.364V       |     3.53V        |
+|   VR8   |      1.003V       |     1.07V        | 
 
 ## Part 3 - Potentiometer
 
