@@ -98,6 +98,7 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 |     R3     |      2.99E3      |
 
 |  Current   |    Reading (mA)  |
+| ---------- |----------------- |
 |    Imax    |       0.395      |
 					
 
