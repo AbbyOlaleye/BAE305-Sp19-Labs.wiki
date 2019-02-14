@@ -26,7 +26,7 @@ Get familiar with the inner-workings of PartSim, an online circuit simulator. Id
  
 
 ![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwer.JPG)
-![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwe.JPG)
+![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/rdt.JPG)
 
 # Assembly Procedures
 ## Part 1
