@@ -48,7 +48,12 @@
 
 ## Part 3 - Potentiometer
 
-|           |                  | 
+|    R?     |                  | 
 | --------- | ---------------- |
+|     R1    |                  |
+|     R2    |                  |
+|     R3    |                  |
+|     R4    |                  |
+|    Imax   |                  |
 
 # Discussion
