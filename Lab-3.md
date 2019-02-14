@@ -111,3 +111,9 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 ### Q3: Why is there a difference in the voltage in some branches?
 
 ### Q4:  What is the sensor resistance (R1) when the sensor reads 3.63V?
+
+### Q5:  What is the sensor resistance (R2) when the sensor reads 0.354V?
+
+### Q6:  What is the sensor resistance (R3) when the sensor reads 1.09V?
+
+### Q7: If the maximum current for the sensor is 0.4mA, will the sensor work with this circuit? What is the maximum current for this circuit?
