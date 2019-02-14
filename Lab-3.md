@@ -1,5 +1,7 @@
-Lab 3
+# Lab 3 - Circuit Analysis - KVL, KCL, Simulation
 
-#m
+# By: Jordan Luciano and Abby Olaleye
+
+# Summary 
 
 ![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwe.JPG)
