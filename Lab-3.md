@@ -8,5 +8,6 @@
 ![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwe.JPG)
 
 # Results
+| Voltage | Measured Voltages | Simulated Voltage| 
 
 # Discussion
