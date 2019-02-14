@@ -10,7 +10,7 @@
 # Results
 | Current | Simulated Currents |
 | ------- | ------------------ |
-| ------- |                    |
+|         |                    |
 
 | Voltage | Measured Voltages | Simulated Voltage| 
 | --------| ----------------- | ---------------- |
