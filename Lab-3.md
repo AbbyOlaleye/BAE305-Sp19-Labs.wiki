@@ -113,7 +113,7 @@ Branches in parallel have the same voltage running through them, while branches 
 ### Q3: Why is there a difference in the voltage in some branches?
 The voltage across the branches are not the same because of the resistor R5 in series with the parallel voltages
 
-### Q4:  What is the sensor resistance (R1) when the sensor reads 3.63V?
+### Q4:  What is the sensor resistance (R1) when the sensor reads 3.63V? 12.38E3Ω
 
 ### Q5:  What is the sensor resistance (R2) when the sensor reads 0.354V?
 
