@@ -7,6 +7,16 @@
 ![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwer.JPG)
 ![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwe.JPG)
 
+# Procedures
+## Part 1
+
+
+## Part 2.1
+
+## Part 2.2
+
+## Part 3
+
 # Results
 ## Part 1 - Series Circuit
 
