@@ -106,6 +106,7 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 * I4 = I1 + I5
 
 ### Q2: Which branches have the same voltage? Which do not?
+The branch of R2 and R3 should have the same voltage as R4. The branch of R7 and R8 should have the same voltage as R6. 
 
 ### Q3: Why is there a difference in the voltage in some branches?
 
