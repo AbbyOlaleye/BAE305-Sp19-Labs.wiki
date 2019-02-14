@@ -45,6 +45,7 @@ Get familiar with the inner-workings of PartSim, an online circuit simulator. Id
 | ------- | ---------------------- |
 |   I1    |        1.2E-3          |
 | Voltage |  Measured Voltage (V)  | Simulated Voltage (V) |
+| ------- | ---------------------- | --------------------- |
 |   VR1   |        1.189           |        1.2            |
 |   VR2   |        2.626           |        2.66           |
 |   VR3   |        6.072           |        6.14
