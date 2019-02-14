@@ -41,6 +41,7 @@ Using the voltage probes (on proto board and simulation) measure and record the 
 
 ## Part 3
 Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determine the correct resistance (R?) to place in series with the sensor to yield a voltage output between 0-5V across the sensor 
+![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/iok.JPG)
 
 ## Part 4
 * Login to TinkerCAD Circuits
