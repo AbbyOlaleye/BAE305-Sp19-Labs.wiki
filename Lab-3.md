@@ -24,10 +24,6 @@ Get familiar with the inner-workings of PartSim, an online circuit simulator. Id
 * Black and red leads with probes
 * Proto board
  
-
-![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwer.JPG)
-![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/rdt.JPG)
-
 # Assembly Procedures
 ## Part 1
 * Build circuit below with simulation software (PartSim) and a proto board
@@ -36,10 +32,22 @@ Get familiar with the inner-workings of PartSim, an online circuit simulator. Id
 ![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/qwer.JPG)
 
 ## Part 2.1
+* Build circuit below with simulation software (PartSim) and a proto board
+* Measure and record the branch currents 
+![](https://raw.githubusercontent.com/AbbyOlaleye/BAE305-Sp19-Labs/master/rdt.JPG)
 
 ## Part 2.2
+Using the voltage probes (on proto board and simulation) measure and record the voltage drop across the resistors
 
 ## Part 3
+Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determine the correct resistance (R?) to place in series with the sensor to yield a voltage output between 0-5V across the sensor 
+
+## Part 4
+* Login to TinkerCAD Circuits
+* Start simulation
+* Starters -> Arduino and Blink
+* Follow instructions in the code
+* Find and run starter analog
 
 # Results
 ## Part 1 - Series Circuit
