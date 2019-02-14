@@ -107,15 +107,6 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 |     R3     |                  |
 |     R4     |                  |
 |    Imax    |                  |
-
-# Lab Questions Answered
-
-
-
-	
 					
-4. What is the sensor resistance (R1) when the sensor reads 3.63V?
-5. What is the sensor resistance (R2) when the sensor reads 3.63V?
-
 
 # Discussion
