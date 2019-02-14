@@ -103,6 +103,7 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 # Discussion
 ### Q1: In your lab report show currents entering and leaving a node using equations:
 * I2 = I1 - I3
+** j
 * I4 = I1 + I5
 * I5 = I6 + I7
 * I6 = I5 - I7
