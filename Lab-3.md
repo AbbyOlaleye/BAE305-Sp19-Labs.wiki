@@ -90,14 +90,15 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 
 ## Part 3 - Potentiometer
 
-| Resistance |     Reading (kΩ) | 
+| Resistance |    Reading (Ω)   | 
 | ---------- | ---------------- |
-|     R?     |      35.7        |
-|     R1     |                  |
-|     R2     |                  |
-|     R3     |                  |
-|     R4     |                  |
-|    Imax    |                  |
+|     R?     |      35.7E3      |
+|     R1     |      12.38E3     |
+|     R2     |      919         |
+|     R3     |      2.99E3      |
+
+|  Current   |    Reading (mA)  |
+|    Imax    |       0.395      |
 					
 
 # Discussion
@@ -106,7 +107,7 @@ Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determ
 * I4 = I1 + I5
 
 ### Q2: Which branches have the same voltage? Which do not?
-The branch of R2 and R3 should have the same voltage as R4. The branch of R7 and R8 should have the same voltage as R6. The voltage across these are not the same because of the resistor R5 in series with the parallel voltages
+The branch of R2 and R3 should have the same voltage as R4. The branch of R7 and R8 should have the same voltage as R6. The voltage across these are not the same because of the resistor R5 in series with the parallel voltages. 
 
 ### Q3: Why is there a difference in the voltage in some branches?
 The voltage across the branches are not the same because of the resistor R5 in series with the parallel voltages
