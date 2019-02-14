@@ -9,5 +9,7 @@
 
 # Results
 | Voltage | Measured Voltages | Simulated Voltage| 
+| --------| ----------------- | ---------------- |
+|   VR1   | 
 
 # Discussion
