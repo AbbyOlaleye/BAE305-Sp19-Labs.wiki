@@ -21,6 +21,8 @@
 |   VR3   |
 |   VR4   |
 
+## Part 2.1 - KCL
+
 | Current | Simulated Currents |
 | --------| ------------------ |
 |    I1   | 
@@ -31,5 +33,22 @@
 |    I6   |
 |    I7   |
 
+## Part 2.2 - KVL
+
+|           | Measured Voltage | Simulated Voltage |
+| --------- | ---------------- | ----------------- |
+|    VR1    |                  |                   |
+|    VR2    |                  |                   |
+|    VR3    |                  |                   |
+|    VR4    |                  |                   |
+|    VR5    |                  |                   |
+|    VR6    |                  |                   |
+|    VR7    |                  |                   |
+|    VR8    |                  |                   |
+
+## Part 3 - Potentiometer
+
+|           |                  | 
+| --------- | ---------------- |
 
 # Discussion
